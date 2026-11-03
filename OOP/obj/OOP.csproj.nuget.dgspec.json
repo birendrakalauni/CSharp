@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\CSharp\\oop\\OOP.csproj": {}
+    "D:\\CSharp\\OOP\\OOP.csproj": {}
   },
   "projects": {
-    "D:\\CSharp\\oop\\OOP.csproj": {
+    "D:\\CSharp\\OOP\\OOP.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\CSharp\\oop\\OOP.csproj",
+        "projectUniqueName": "D:\\CSharp\\OOP\\OOP.csproj",
         "projectName": "OOP",
-        "projectPath": "D:\\CSharp\\oop\\OOP.csproj",
+        "projectPath": "D:\\CSharp\\OOP\\OOP.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "D:\\CSharp\\oop\\obj\\",
+        "outputPath": "D:\\CSharp\\OOP\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -59,7 +59,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.318/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.320/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

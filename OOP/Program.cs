@@ -4,7 +4,9 @@
     {
         static void Main()  //entry point for console app
         {
-           InterfaceExample.Run();
+        //    InterfaceExample.Run();
+        MethodOverridingExample.Run();
+
         }
     }
 }
