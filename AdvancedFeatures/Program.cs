@@ -4,7 +4,8 @@
     {
         static void Main()
         {
-        ThrowExample.Run();
+        // ThrowExample.Run();
+        ExceptionHandlingExample.Run();
         }
     }
 }
