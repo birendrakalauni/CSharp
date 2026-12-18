@@ -5,7 +5,8 @@
         static void Main()
         {
         // ThrowExample.Run();
-        ExceptionHandlingExample.Run();
+        // ExceptionHandlingExample.Run();
+        GenericClassExample<int>.Run();
         }
     }
 }
